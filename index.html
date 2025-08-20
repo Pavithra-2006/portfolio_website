@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>About Me - Pavithra M S</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+
+    
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            display: flex; /* Flex layout for sidebar + content */
+        }
+
+        .sidebar {
+            background-color: #808080;
+            color: white;
+            width: 250px; /* Fixed width for alignment */
+            padding: 20px;
+            box-sizing: border-box;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .sidebar img {
+            width: 200px;             /* Fixed width */
+            height: 200px;            /* Fixed height */
+            object-fit: cover;        /* Prevent distortion */
+            border-radius: 50%;       /* Circular image */
+            display: block;
+            margin: 0 auto 15px;      /* Center + spacing */
+            border: 3px solid white;  /* White border */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5); /* Shadow for depth */
+        }
+
+        .sidebar h1 {
+            font-size: 20px;
+            margin: 10px 0 5px;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            margin: 8px 0;
+            font-weight: bold;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+
+        .content {
+            flex: 1;
+            padding: 20px;
+            box-sizing: border-box;
+        }
+
+        .icon {
+            width: 18px;
+            height: 18px;
+            vertical-align: middle;
+            margin-right: 8px;
+        }
+
+        .contact-list li {
+            margin: 8px 0;
+            list-style: none;
+        }
+
+        .contact-list a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .contact-list a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+
+<div class="sidebar">
+    <img src="blazer1.jpg" alt="Pavithra Photo">
+    <h1>Pavithra M S</h1>
+    <p>AI&DS - Pre-final Year</p>
+
+    <div class="nav-links">
+        <a href="index.html">About Me</a>
+        <a href="education.html">Education</a>
+        <a href="projects.html">Projects</a>
+        <a href="internships.html">Internships</a>
+        <a href="roles.html">Roles & Responsibilities</a>
+    </div>
+</div>
+
+<div class="content">
+    <h2>About Me</h2>
+    <p>
+        A passionate learner in Artificial Intelligence and Data Science, 
+        with a creative side in graphic design. I enjoy solving problems 
+        with Python, exploring data to find patterns, and turning ideas 
+        into simple, user-friendly designs.
+    </p>
+    <p>
+        Currently, I'm the Secretary of the Rotaract Club of Tiruppur Phoenix 
+        and a designer at Sigma Creations.
+    </p>
+
+    <h2>Contact Details</h2>
+    <ul class="contact-list">
+        <li>
+            <img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Email Icon" class="icon">
+            <a href="mailto:pavithrams2006@example.com" style="color: blue;">pavithrams2006@example.com</a> <!-- Inline CSS -->
+        </li>
+        <li>
+            <img src="https://cdn-icons-png.flaticon.com/512/724/724664.png" alt="Phone Icon" class="icon">
+            +91 6382875243
+        </li>
+        <li>
+            <img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn Icon" class="icon">
+            <a href="https://www.linkedin.com/in/pavithra-sekar" target="_blank">
+                linkedin.com/in/pavithra-sekar
+            </a>
+        </li>
+        <li>
+            <img src="https://leetcode.com/favicon-32x32.png" alt="LeetCode Icon" class="icon">
+            <a href="https://leetcode.com/u/Pavithra-Sekar/" target="_blank">
+                leetcode.com/pavithrasekar
+            </a>
+        </li>
+    </ul>
+</div>
+
+</body>
+</html>

@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roles - Pavithra M S</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Font Awesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            background: #f7f9fc;
+        }
+         .sidebar {
+            background-color: #808080;
+            color: white;
+            width: 250px; /* Fixed width for alignment */
+            padding: 20px;
+            box-sizing: border-box;
+            height: 100vh;
+            text-align: center;
+        }
+
+        .sidebar img {
+            width: 200px;             /* Fixed width */
+            height: 200px;            /* Fixed height */
+            object-fit: cover;        /* Prevent distortion */
+            border-radius: 50%;       /* Circular image */
+            display: block;
+            margin: 0 auto 15px;      /* Center + spacing */
+            border: 3px solid white;  /* White border */
+            box-shadow: 0 4px 8px rgba(0,0,0,0.5); /* Shadow for depth */
+        }
+
+        .sidebar h1 {
+            font-size: 20px;
+            margin: 10px 0 5px;
+        }
+
+        .nav-links a {
+            display: block;
+            color: white;
+            text-decoration: none;
+            margin: 8px 0;
+            font-weight: bold;
+        }
+
+        .nav-links a:hover {
+            text-decoration: underline;
+        }
+        .content {
+            margin-left: 270px;
+            padding: 20px;
+        }
+        h2 {
+            color: #4a90e2;
+            margin-bottom: 20px;
+        }
+        .roles-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+        }
+        .card {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 3px 8px rgba(0,0,0,0.1);
+            display: flex;
+            align-items: flex-start;
+            gap: 15px;
+            opacity: 0;
+            transform: translateY(20px);
+            animation: fadeInUp 0.8s forwards;
+        }
+        .card:nth-child(2) { animation-delay: 0.2s; }
+        .card i {
+            font-size: 28px;
+            color: #4a90e2;
+        }
+        @keyframes fadeInUp {
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        .card-details h3 {
+            margin: 0;
+            font-size: 18px;
+        }
+        .card-details p {
+            margin: 5px 0;
+            color: #555;
+        }
+    </style>
+</head>
+<body>
+
+<div class="sidebar">
+    <img src="blazer1.jpg" alt="Pavithra Photo">
+    <h1>Pavithra M S</h1>
+    <p>AI&DS - Pre-final Year</p>
+    <div class="nav-links">
+        <a href="index.html">About Me</a>
+        <a href="education.html">Education</a>
+        <a href="projects.html">Projects</a>
+        <a href="internships.html">Internships</a>
+        <a href="roles.html" class="active">Roles & Responsibilities</a>
+    </div>
+</div>
+
+<div class="content">
+    <h2><i class="fa-solid fa-user-tie"></i> Roles & Responsibilities</h2>
+    <div class="roles-grid">
+        <div class="card">
+            <i class="fa-solid fa-paintbrush"></i>
+            <div class="card-details">
+                <h3>Designer - Sigma Creations</h3>
+                <p>Responsible for creating engaging designs for events, promotions, and branding materials, ensuring visual consistency and creativity.</p>
+            </div>
+        </div>
+        <div class="card">
+            <i class="fa-solid fa-users"></i>
+            <div class="card-details">
+                <h3>Secretary Communication & Membership Chair</h3>
+                <p>Rotaract Club of Tiruppur Phoenix</p>
+                <p>Managing club communications, member engagement, and recruitment while organizing and promoting events effectively.</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
